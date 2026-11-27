@@ -8,13 +8,27 @@
 
 ---
 
-### 👩‍💻 Men haqimda
 
-- 🚀 **Backend** va **Web** dasturchiman
-- 🐍 Asosan **Python** (Telegram botlar, server tomoni) bilan ishlayman
-- 🌐 **Frontend**: HTML, CSS, JavaScript
-- 🌱 Hozir yangi texnologiyalarni o'rganishda davom etyapman
-- ⚡ Bo'sh vaqtimda kichik loyihalar va botlar yarataman
+## 👨‍💻 About Me
+
+I'm a passionate **Full-Stack Developer** focused on building modern web applications, scalable backend systems, and intelligent solutions.
+
+- 🚀 Specialized in **Backend Development** and **Web Development**
+- 🐍 Working primarily with **Python, Django, FastAPI, and REST APIs**
+- 🌐 Building modern interfaces with **React, Next.js, JavaScript, and Tailwind CSS**
+- 📱 Developing cross-platform mobile applications with **React Native and Expo**
+- 🤖 Creating Telegram bots and integrating **AI APIs**
+- ⚙️ Working with **PostgreSQL, Redis, Docker, and Nginx**
+- 🌱 Constantly learning, exploring new technologies, and improving my skills
+- 💡 Passionate about turning ideas into practical digital solutions
+
+---
+
+<div align="center">
+
+**"Code. Create. Innovate. Repeat."** 🚀
+
+</div>
 
 ---
 
